@@ -25,16 +25,6 @@ I build it, break it, fix it, then teach it.
 - 1000+ students mentored in live cohorts, and still growing
 - Short videos on the why behind everyday tech, on [YouTube](https://www.youtube.com/@devwithjaydotcom) and [Instagram](https://www.instagram.com/devwithjaydotcom)
 
-<!-- Blog -->
-
-### From the blog
-
-- [Cache Strategies in Distributed Systems](https://blog.devwithjay.com/cache-strategies-in-distributed-systems): why basic TTL caching is not enough
-- [The Thundering Herd Problem](https://blog.devwithjay.com/thundering-herd-problem): why systems suddenly crash
-- [Understanding Tokenization](https://blog.devwithjay.com/understanding-tokenization): how AI breaks language into pieces it can predict
-
-[All posts →](https://blog.devwithjay.com)
-
 <!-- Technologies that I'm working with -->
 
 ### Tech stack
