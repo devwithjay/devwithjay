@@ -25,18 +25,6 @@ I build it, break it, fix it, then teach it.
 - 1000+ students mentored in live cohorts, and still growing
 - Short videos on the why behind everyday tech, on [YouTube](https://www.youtube.com/@devwithjaydotcom) and [Instagram](https://www.instagram.com/devwithjaydotcom)
 
-<!-- Projects -->
-
-### Things I've built
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Mentora](https://mentora-mind.vercel.app) ([code](https://github.com/devwithjay/mentora)) | AI companion with guidance from the Bhagavad Gita | Next.js, PostgreSQL, OpenAI, Qdrant |
-| [Proofkit](https://proofkit-io.vercel.app) | Collect testimonials and show them on a Wall of Love | Next.js, PostgreSQL, Drizzle |
-| [AlgoArena](https://algo-arena-pro.vercel.app) | Coding battles that run your code in many languages | Next.js, PostgreSQL, Judge0 |
-| [DevTinder](https://dev-tinder-connect.vercel.app) ([code](https://github.com/devwithjay/dev-tinder)) | Developers match, connect and chat in real time | React, Express, MongoDB, Socket.IO |
-| [TaskFlow](https://the-taskflow.vercel.app) ([code](https://github.com/devwithjay/taskflow)) | Task manager with inline editing and live updates | React, Express, MongoDB |
-
 <!-- Blog -->
 
 ### From the blog
